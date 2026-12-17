@@ -1,0 +1,4 @@
+
+npm install
+npm run dev      # 开发预览 http://127.0.0.1:5173
+npm run build    # 重新构建 dist
